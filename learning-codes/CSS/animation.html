@@ -1,101 +1,92 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CSS Animation Module</title>
-<link rel="stylesheet" href="animation.css">
-</head>
-<body>
-<main>
-<h1>CSS Animation Module</h1>
+<!DOCTYPE html> <!-- Defines this document as HTML5 -->
+<html lang="en"> <!-- Starts the HTML document and sets language to English -->
 
-<h2>1. Basic animation (your box)</h2>
-<div class="stage"><div id="box1">WATCH ME!</div></div>
+<head> <!-- Contains page information and settings -->
 
-<h2>2. Timing functions</h2>
-<div id="race" class="run">
-  <div class="track"><small>linear</small><div class="dot" style="--t:linear"></div></div>
-  <div class="track"><small>ease</small><div class="dot" style="--t:ease"></div></div>
-  <div class="track"><small>ease-in-out</small><div class="dot" style="--t:ease-in-out"></div></div>
-  <div class="track"><small>steps(6)</small><div class="dot" style="--t:steps(6)"></div></div>
-  <div class="track"><small>cubic-bezier</small><div class="dot" style="--t:cubic-bezier(.6,-0.5,.3,1.5)"></div></div>
-</div>
-<button data-replay="race">Replay</button>
+    <meta charset="UTF-8"> <!-- Supports standard characters and symbols -->
 
-<h2>3. Direction + iteration count</h2>
-<div id="dir">
-  <div class="track"><small>normal</small><div class="dot" style="--d:normal"></div></div>
-  <div class="track"><small>reverse</small><div class="dot" style="--d:reverse"></div></div>
-  <div class="track"><small>alternate</small><div class="dot" style="--d:alternate"></div></div>
-  <div class="track"><small>alternate-reverse</small><div class="dot" style="--d:alternate-reverse"></div></div>
-</div>
-<button data-replay="dir">Replay</button>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes the page responsive on different devices -->
 
-<h2>4. Fill mode (1.5s delay)</h2>
-<div id="fill" class="run">
-  <div class="track"><small>none</small><div class="dot" style="--f:none"></div></div>
-  <div class="track"><small>forwards</small><div class="dot" style="--f:forwards"></div></div>
-  <div class="track"><small>backwards</small><div class="dot" style="--f:backwards"></div></div>
-  <div class="track"><small>both</small><div class="dot" style="--f:both"></div></div>
-</div>
-<button data-replay="fill">Replay</button>
+    <title>CSS Animation Module</title> <!-- Sets the browser tab title -->
 
-<h2>5. Play state</h2>
-<div class="sq spinner" id="sp">spin</div>
-<button id="pauseBtn">Pause / Resume</button>
+    <!-- Connect external CSS file -->
+    <link rel="stylesheet" href="animation.css"> <!-- Connects animation.css to this HTML file -->
 
-<h2>6. Multi-step keyframes (bounce)</h2>
-<div class="stage"><div class="ball" id="ball"></div></div>
-<button data-replay="ball">Restart</button>
+</head> <!-- Ends the head section -->
 
-<h2>7. Stagger</h2>
-<ul class="stag run" id="stag">
-  <li style="--i:0">First</li>
-  <li style="--i:1">Second</li>
-  <li style="--i:2">Third</li>
-  <li style="--i:3">Fourth</li>
-</ul>
-<button data-replay="stag">Replay</button>
+<body> <!-- Contains all visible website content -->
 
-<h2>8. Multiple animations + pulse</h2>
-<div class="multi">Hello</div>
+<main> <!-- Contains the main content of the webpage -->
 
-<h2>9. JS events</h2>
-<div id="evBox"></div>
-<button id="evBtn">Run</button>
-<pre id="log">events appear here</pre>
-</main>
+    <h1>CSS Animation Module</h1> <!-- Main heading of the webpage -->
 
-<script>
-function replay(el, c){ el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
 
-document.querySelectorAll('[data-replay]').forEach(function(b){
-  b.addEventListener('click', function(){
-    var t = document.getElementById(b.dataset.replay);
-    if (t.id === 'dir') {
-      t.querySelectorAll('.dot').forEach(function(d){
-        d.style.animation = 'none'; void d.offsetWidth; d.style.animation = '';
-      });
-    } else {
-      replay(t, 'run');
-    }
-  });
-});
+    <!-- 1. Basic Animation -->
+    <h2>1. Basic Animation</h2> <!-- Heading for the first section -->
 
-document.getElementById('pauseBtn').addEventListener('click', function(){
-  document.getElementById('sp').classList.toggle('paused');
-});
+    <div class="stage"> <!-- Creates a container for the animation -->
 
-var ev = document.getElementById('evBox'), log = document.getElementById('log');
-['animationstart','animationiteration','animationend'].forEach(function(n){
-  ev.addEventListener(n, function(e){
-    log.textContent += '\n' + n + ' (' + e.animationName + ')';
-  });
-});
-document.getElementById('evBtn').addEventListener('click', function(){
-  log.textContent = 'events:'; replay(ev, 'ev');
-});
-</script>
-</body>
-</html>
+        <div id="box1">WATCH ME!</div> <!-- Creates the animated box with the ID box1 -->
+
+    </div> <!-- Ends the animation container -->
+
+
+    <!-- 2. Animation Timing Functions -->
+    <h2>2. Timing Functions</h2> <!-- Heading for the second section -->
+
+    <div id="race"> <!-- Groups all timing function examples together -->
+
+        <div class="track"> <!-- Creates the first animation track -->
+            <small>linear</small> <!-- Displays the timing function name -->
+            <div class="dot" style="--t:linear"></div> <!-- Creates a dot and sets its timing function to linear -->
+        </div> <!-- Ends the first track -->
+
+        <div class="track"> <!-- Creates the second animation track -->
+            <small>ease</small> <!-- Displays the timing function name -->
+            <div class="dot" style="--t:ease"></div> <!-- Creates a dot and sets its timing function to ease -->
+        </div> <!-- Ends the second track -->
+
+        <div class="track"> <!-- Creates the third animation track -->
+            <small>ease-in-out</small> <!-- Displays the timing function name -->
+            <div class="dot" style="--t:ease-in-out"></div> <!-- Creates a dot and sets its timing function to ease-in-out -->
+        </div> <!-- Ends the third track -->
+
+        <div class="track"> <!-- Creates the fourth animation track -->
+            <small>steps(6)</small> <!-- Displays the timing function name -->
+            <div class="dot" style="--t:steps(6)"></div> <!-- Creates a dot that moves in 6 steps -->
+        </div> <!-- Ends the fourth track -->
+
+        <div class="track"> <!-- Creates the fifth animation track -->
+            <small>cubic-bezier</small> <!-- Displays the timing function name -->
+            <div class="dot" style="--t:cubic-bezier(.6,-0.5,.3,1.5)"></div> <!-- Creates a dot with a custom animation speed curve -->
+        </div> <!-- Ends the fifth track -->
+
+    </div> <!-- Ends the timing functions section -->
+
+
+    <!-- 3. Animation Play State -->
+    <h2>3. Play State</h2> <!-- Heading for the third section -->
+
+    <div class="sq spinner">spin</div> <!-- Creates a box that continuously rotates using CSS -->
+
+
+    <!-- 4. Multi-step Keyframes -->
+    <h2>4. Multi-step Keyframes (Bounce)</h2> <!-- Heading for the fourth section -->
+
+    <div class="stage"> <!-- Creates a container for the bouncing animation -->
+
+        <div class="ball"></div> <!-- Creates the ball animated using CSS keyframes -->
+
+    </div> <!-- Ends the animation container -->
+
+
+    <!-- 5. Multiple Animations -->
+    <h2>5. Multiple Animations + Pulse</h2> <!-- Heading for the fifth section -->
+
+    <div class="multi">Hello</div> <!-- Creates an element with multiple CSS animations -->
+
+</main> <!-- Ends the main content -->
+
+</body> <!-- Ends the visible webpage content -->
+
+</html> <!-- Ends the HTML document -->
