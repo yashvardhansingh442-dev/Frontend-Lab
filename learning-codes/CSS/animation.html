@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Animation Module</title>
+<link rel="stylesheet" href="animation.css">
+</head>
+<body>
+<main>
+<h1>CSS Animation Module</h1>
+
+<h2>1. Basic animation (your box)</h2>
+<div class="stage"><div id="box1">WATCH ME!</div></div>
+
+<h2>2. Timing functions</h2>
+<div id="race" class="run">
+  <div class="track"><small>linear</small><div class="dot" style="--t:linear"></div></div>
+  <div class="track"><small>ease</small><div class="dot" style="--t:ease"></div></div>
+  <div class="track"><small>ease-in-out</small><div class="dot" style="--t:ease-in-out"></div></div>
+  <div class="track"><small>steps(6)</small><div class="dot" style="--t:steps(6)"></div></div>
+  <div class="track"><small>cubic-bezier</small><div class="dot" style="--t:cubic-bezier(.6,-0.5,.3,1.5)"></div></div>
+</div>
+<button data-replay="race">Replay</button>
+
+<h2>3. Direction + iteration count</h2>
+<div id="dir">
+  <div class="track"><small>normal</small><div class="dot" style="--d:normal"></div></div>
+  <div class="track"><small>reverse</small><div class="dot" style="--d:reverse"></div></div>
+  <div class="track"><small>alternate</small><div class="dot" style="--d:alternate"></div></div>
+  <div class="track"><small>alternate-reverse</small><div class="dot" style="--d:alternate-reverse"></div></div>
+</div>
+<button data-replay="dir">Replay</button>
+
+<h2>4. Fill mode (1.5s delay)</h2>
+<div id="fill" class="run">
+  <div class="track"><small>none</small><div class="dot" style="--f:none"></div></div>
+  <div class="track"><small>forwards</small><div class="dot" style="--f:forwards"></div></div>
+  <div class="track"><small>backwards</small><div class="dot" style="--f:backwards"></div></div>
+  <div class="track"><small>both</small><div class="dot" style="--f:both"></div></div>
+</div>
+<button data-replay="fill">Replay</button>
+
+<h2>5. Play state</h2>
+<div class="sq spinner" id="sp">spin</div>
+<button id="pauseBtn">Pause / Resume</button>
+
+<h2>6. Multi-step keyframes (bounce)</h2>
+<div class="stage"><div class="ball" id="ball"></div></div>
+<button data-replay="ball">Restart</button>
+
+<h2>7. Stagger</h2>
+<ul class="stag run" id="stag">
+  <li style="--i:0">First</li>
+  <li style="--i:1">Second</li>
+  <li style="--i:2">Third</li>
+  <li style="--i:3">Fourth</li>
+</ul>
+<button data-replay="stag">Replay</button>
+
+<h2>8. Multiple animations + pulse</h2>
+<div class="multi">Hello</div>
+
+<h2>9. JS events</h2>
+<div id="evBox"></div>
+<button id="evBtn">Run</button>
+<pre id="log">events appear here</pre>
+</main>
+
+<script>
+function replay(el, c){ el.classList.remove(c); void el.offsetWidth; el.classList.add(c); }
+
+document.querySelectorAll('[data-replay]').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = document.getElementById(b.dataset.replay);
+    if (t.id === 'dir') {
+      t.querySelectorAll('.dot').forEach(function(d){
+        d.style.animation = 'none'; void d.offsetWidth; d.style.animation = '';
+      });
+    } else {
+      replay(t, 'run');
+    }
+  });
+});
+
+document.getElementById('pauseBtn').addEventListener('click', function(){
+  document.getElementById('sp').classList.toggle('paused');
+});
+
+var ev = document.getElementById('evBox'), log = document.getElementById('log');
+['animationstart','animationiteration','animationend'].forEach(function(n){
+  ev.addEventListener(n, function(e){
+    log.textContent += '\n' + n + ' (' + e.animationName + ')';
+  });
+});
+document.getElementById('evBtn').addEventListener('click', function(){
+  log.textContent = 'events:'; replay(ev, 'ev');
+});
+</script>
+</body>
+</html>

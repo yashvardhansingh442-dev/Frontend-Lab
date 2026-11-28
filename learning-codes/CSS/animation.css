@@ -1,0 +1,89 @@
+/* ---------- Page ---------- */
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,sans-serif;background:#fafaf7;color:#1c1b19}
+main{max-width:800px;margin:0 auto;padding:24px 16px 80px}
+h2{margin:1.8em 0 .5em;font-size:1.2rem}
+button{padding:6px 14px;border:1px solid #ccc;border-radius:8px;background:#efeee8;cursor:pointer;margin-top:6px}
+pre{background:#f3f2ec;padding:10px;border-radius:8px;overflow-x:auto}
+.stage{background:#efeee8;border-radius:10px;padding:12px;overflow:hidden}
+.track{position:relative;height:34px;background:#efeee8;border-radius:8px;margin:6px 0;overflow:hidden}
+.track small{position:absolute;right:8px;top:6px;color:#777;font-size:.75rem}
+.dot{position:absolute;left:0;top:5px;width:24px;height:24px;border-radius:50%;background:#e5484d}
+
+/* ---------- Keyframes ---------- */
+@keyframes mySlide{
+  from{transform:translateX(-100%)}
+  to{transform:translateX(0)}
+}
+@keyframes go{
+  from{left:0}
+  to{left:calc(100% - 24px)}
+}
+@keyframes fm{
+  from{left:40%;background:orange}
+  to{left:calc(100% - 24px)}
+}
+@keyframes spin{
+  to{transform:rotate(360deg)}
+}
+@keyframes bounce{
+  0%{transform:translateY(0) scaleY(1);animation-timing-function:ease-out}
+  50%{transform:translateY(-80px) scaleY(1.1);animation-timing-function:ease-in}
+  92%{transform:translateY(0) scaleY(1)}
+  96%{transform:translateY(0) scaleY(.7)}
+  100%{transform:translateY(0) scaleY(1)}
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(16px)}
+  to{opacity:1;transform:none}
+}
+@keyframes pulse{
+  50%{transform:scale(1.15);opacity:.7}
+}
+
+/* ---------- 1. Your box (fixed) ---------- */
+#box1{
+  width:150px;height:140px;
+  background:red;color:#fff;
+  font-size:20px;font-weight:700;
+  text-align:center;line-height:140px;
+  animation:mySlide 6s linear infinite;
+}
+
+/* ---------- 2. Timing functions ---------- */
+#race.run .dot{animation:go 2s var(--t) forwards}
+
+/* ---------- 3. Direction + iteration ---------- */
+#dir .dot{animation:go 1.2s ease-in-out 3 var(--d)}
+
+/* ---------- 4. Fill mode ---------- */
+#fill.run .dot{animation:fm 1.5s 1.5s var(--f)}
+
+/* ---------- 5. Play state ---------- */
+.sq{width:70px;height:70px;border-radius:12px;background:#2f6fed;color:#fff;display:grid;place-items:center;font-weight:700}
+.spinner{animation:spin 2s linear infinite}
+.spinner.paused{animation-play-state:paused}
+
+/* ---------- 6. Bounce ---------- */
+.ball{width:50px;height:50px;margin:90px auto 0;border-radius:50%;background:#e5484d}
+.ball.run{animation:bounce 1.4s infinite}
+
+/* ---------- 7. Stagger ---------- */
+.stag{padding:0;margin:0}
+.stag li{list-style:none;opacity:0;background:#efeee8;margin:4px 0;padding:6px 12px;border-radius:8px}
+.stag.run li{animation:fadeUp .5s ease-out both;animation-delay:calc(var(--i) * 120ms)}
+
+/* ---------- 8. Multiple animations ---------- */
+.multi{
+  display:inline-block;padding:10px 20px;background:#e5484d;color:#fff;border-radius:8px;
+  animation:fadeUp .6s ease-out both, pulse 1.2s 1s ease-in-out infinite;
+}
+
+/* ---------- 9. JS events ---------- */
+#evBox{width:50px;height:50px;background:#2f6fed;border-radius:8px}
+#evBox.ev{animation:fadeUp .6s ease-out 3}
+
+/* ---------- Accessibility ---------- */
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms !important;animation-iteration-count:1 !important}
+}
