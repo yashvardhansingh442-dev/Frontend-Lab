@@ -26,6 +26,6 @@ Open [index.html](index.html) in a browser to reach every page from one place.
 
 | Folder | Pages |
 |---|---|
-| JavaScript | [index](JAVASCRIPT/index.html) |
+| JavaScript | [index](JAVASCRIPT/index.html), [variable](JAVASCRIPT/variable.html) |
 
 [Back to the repo](../../README.md)
