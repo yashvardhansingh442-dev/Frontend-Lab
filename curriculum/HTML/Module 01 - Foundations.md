@@ -1,5 +1,18 @@
 # Module 01: Foundations
 
+![Map of the lessons in this module](../../assets/module-01.svg)
+
+[All modules](README.md) | [Next](Module%2002%20-%20text-content.md)
+
+**Lessons**
+
+- [Lesson 1: How the Web Works](#lesson-1-how-the-web-works)
+- [Lesson 2: Setting Up](#lesson-2-setting-up)
+- [Lesson 3: Anatomy of an HTML Document](#lesson-3-anatomy-of-an-html-document)
+- [Lesson 4: Elements, Tags, Attributes, and Nesting](#lesson-4-elements-tags-attributes-and-nesting)
+- [Lesson 5: Comments, Whitespace, and Character Entities](#lesson-5-comments-whitespace-and-character-entities)
+- [Lesson 6: Module Project - Hello World Page](#lesson-6-module-project---hello-world-page)
+
 **Folder:** `01-foundations/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 6 to 8 hours

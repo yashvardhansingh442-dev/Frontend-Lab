@@ -1,5 +1,18 @@
 # Module 07: Semantic HTML
 
+![Map of the lessons in this module](../../assets/module-07.svg)
+
+[Previous](Module%2006%20-%20Forms.md) | [All modules](README.md) | [Next](Module%2008%20-%20Accessibility.md)
+
+**Lessons**
+
+- [Lesson 1: Why Semantics Matter](#lesson-1-why-semantics-matter)
+- [Lesson 2: Page Structure Elements](#lesson-2-page-structure-elements)
+- [Lesson 3: `<div>` and `<span>` vs Semantic Tags](#lesson-3-div-and-span-vs-semantic-tags)
+- [Lesson 4: `<details>`, `<summary>`, `<dialog>`, `<time>`, and `<address>`](#lesson-4-details-summary-dialog-time-and-address)
+- [Lesson 5: Document Outline and Heading Hierarchy](#lesson-5-document-outline-and-heading-hierarchy)
+- [Lesson 6: Module Project - Blog Article Layout](#lesson-6-module-project---blog-article-layout)
+
 **Folder:** `07-semantic-html/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 6 to 8 hours

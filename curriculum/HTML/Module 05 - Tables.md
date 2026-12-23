@@ -1,5 +1,17 @@
 # Module 05: Tables
 
+![Map of the lessons in this module](../../assets/module-05.svg)
+
+[Previous](Module%2004%20-%20Media.md) | [All modules](README.md) | [Next](Module%2006%20-%20Forms.md)
+
+**Lessons**
+
+- [Lesson 1: Table, Row, and Cell Structure](#lesson-1-table-row-and-cell-structure)
+- [Lesson 2: `<thead>`, `<tbody>`, `<tfoot>`, and `<caption>`](#lesson-2-thead-tbody-tfoot-and-caption)
+- [Lesson 3: `colspan` and `rowspan`](#lesson-3-colspan-and-rowspan)
+- [Lesson 4: Accessible Tables - `scope`, `id`, and `headers`](#lesson-4-accessible-tables---scope-id-and-headers)
+- [Lesson 5: Module Project - Timetable or Price Chart](#lesson-5-module-project---timetable-or-price-chart)
+
 **Folder:** `05-tables/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 5 to 7 hours

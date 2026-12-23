@@ -1,5 +1,17 @@
 # Module 03: Links and Navigation
 
+![Map of the lessons in this module](../../assets/module-03.svg)
+
+[Previous](Module%2002%20-%20text-content.md) | [All modules](README.md) | [Next](Module%2004%20-%20Media.md)
+
+**Lessons**
+
+- [Lesson 1: The Anchor Element and Paths](#lesson-1-the-anchor-element-and-paths)
+- [Lesson 2: Internal Page Links and `#id` Jumps](#lesson-2-internal-page-links-and-id-jumps)
+- [Lesson 3: Link Attributes - `target`, `rel`, `download`, `mailto:`, `tel:`](#lesson-3-link-attributes---target-rel-download-mailto-tel)
+- [Lesson 4: Build a Navigation Menu with `<nav>`](#lesson-4-build-a-navigation-menu-with-nav)
+- [Lesson 5: Module Project - Multi-Page Mini Site](#lesson-5-module-project---multi-page-mini-site)
+
 **Folder:** `03-links-navigation/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 6 to 8 hours

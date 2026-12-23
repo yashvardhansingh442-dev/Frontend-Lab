@@ -1,6 +1,8 @@
 # Contributing to Frontend Lab
 
-Thank you for your interest in this repo. Frontend Lab is a learning project: written HTML lessons in `curriculum/` and runnable practice pages in `learning-codes/`. Contributions that make the lessons clearer and the code more correct are welcome.
+![Contributing](assets/contributing.svg)
+
+Thank you for your interest in this repo. Frontend Lab is a learning project: written HTML lessons in `curriculum/` and runnable practice pages in `experimentation/learning-codes/`. Contributions that make the lessons clearer and the code more correct are welcome.
 
 ## Ways to contribute
 
@@ -32,7 +34,7 @@ Before you open an issue, search the existing issues to see if it is already rep
 
 I will review your pull request as soon as I can. I might ask for changes. Please be patient, because this is a personal project.
 
-## Style guide: curriculum (`curriculum/*.md`)
+## Style guide: curriculum (`curriculum/HTML/*.md`)
 
 The lessons use **ASD-STE100 Simplified Technical English**. This keeps them easy to read for beginners and for readers who use English as a second language.
 
@@ -52,7 +54,7 @@ The lessons use **ASD-STE100 Simplified Technical English**. This keeps them eas
 - [ ] Every code example is valid and works in a modern browser.
 - [ ] Links work.
 
-## Style guide: practice code (`learning-codes/`)
+## Style guide: practice code (`experimentation/learning-codes/`)
 
 Each practice page shows one concept. Write it so a beginner can read it.
 

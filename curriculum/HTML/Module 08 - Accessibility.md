@@ -1,5 +1,19 @@
 # Module 08: Accessibility (a11y)
 
+![Map of the lessons in this module](../../assets/module-08.svg)
+
+[Previous](Module%2007%20-%20Semantic-HTML.md) | [All modules](README.md)
+
+**Lessons**
+
+- [Lesson 1: Accessibility Principles (WCAG Basics)](#lesson-1-accessibility-principles-wcag-basics)
+- [Lesson 2: Alt Text Best Practices](#lesson-2-alt-text-best-practices)
+- [Lesson 3: ARIA - Roles, Labels, and When Not to Use Them](#lesson-3-aria---roles-labels-and-when-not-to-use-them)
+- [Lesson 4: Keyboard Navigation and `tabindex`](#lesson-4-keyboard-navigation-and-tabindex)
+- [Lesson 5: Skip Links and Focus Order](#lesson-5-skip-links-and-focus-order)
+- [Lesson 6: Testing with Lighthouse and Screen Readers](#lesson-6-testing-with-lighthouse-and-screen-readers)
+- [Lesson 7: Module Project - Audit and Fix a Broken Page](#lesson-7-module-project---audit-and-fix-a-broken-page)
+
 **Folder:** `08-accessibility/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 8 to 10 hours

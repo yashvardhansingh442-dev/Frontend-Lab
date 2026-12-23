@@ -1,5 +1,17 @@
 # Module 02: Text and Content
 
+![Map of the lessons in this module](../../assets/module-02.svg)
+
+[Previous](Module%2001%20-%20Foundations.md) | [All modules](README.md) | [Next](Module%2003%20-%20link-navigations.md)
+
+**Lessons**
+
+- [Lesson 1: Headings and Paragraphs](#lesson-1-headings-and-paragraphs)
+- [Lesson 2: Text Formatting](#lesson-2-text-formatting)
+- [Lesson 3: Line Breaks, Horizontal Rules, Blockquotes, and Citations](#lesson-3-line-breaks-horizontal-rules-blockquotes-and-citations)
+- [Lesson 4: Lists](#lesson-4-lists)
+- [Lesson 5: Module Project - Personal Bio Page](#lesson-5-module-project---personal-bio-page)
+
 **Folder:** `02-text-content/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 6 to 8 hours

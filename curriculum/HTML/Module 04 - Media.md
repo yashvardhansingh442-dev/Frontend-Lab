@@ -1,5 +1,19 @@
 # Module 04: Media
 
+![Map of the lessons in this module](../../assets/module-04.svg)
+
+[Previous](Module%2003%20-%20link-navigations.md) | [All modules](README.md) | [Next](Module%2005%20-%20Tables.md)
+
+**Lessons**
+
+- [Lesson 1: Images](#lesson-1-images)
+- [Lesson 2: `<figure>` and `<figcaption>`](#lesson-2-figure-and-figcaption)
+- [Lesson 3: Responsive Images - `srcset`, `sizes`, and `<picture>`](#lesson-3-responsive-images---srcset-sizes-and-picture)
+- [Lesson 4: Audio and Video](#lesson-4-audio-and-video)
+- [Lesson 5: `<iframe>` Embeds](#lesson-5-iframe-embeds)
+- [Lesson 6: Inline SVG Basics](#lesson-6-inline-svg-basics)
+- [Lesson 7: Module Project - Photo Gallery Page](#lesson-7-module-project---photo-gallery-page)
+
 **Folder:** `04-media/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 8 to 10 hours
