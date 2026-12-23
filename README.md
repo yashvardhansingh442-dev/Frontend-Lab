@@ -53,7 +53,7 @@ The goal is to understand how the browser, the language, and the tools actually 
 |---|---|
 | HTML and accessibility | 8 written modules, 17 practice pages |
 | CSS | 13 practice pages |
-| JavaScript | 1 practice page |
+| JavaScript | 2 practice pages |
 | TypeScript, React, Next.js, testing, performance | Planned |
 
 ---
