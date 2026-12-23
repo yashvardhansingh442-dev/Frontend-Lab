@@ -1,5 +1,21 @@
 # Module 06: Forms
 
+![Map of the lessons in this module](../../assets/module-06.svg)
+
+[Previous](Module%2005%20-%20Tables.md) | [All modules](README.md) | [Next](Module%2007%20-%20Semantic-HTML.md)
+
+**Lessons**
+
+- [Lesson 1: `<form>`, `action`, and `method`](#lesson-1-form-action-and-method)
+- [Lesson 2: Input Types](#lesson-2-input-types)
+- [Lesson 3: Labels and `for`/`id` Pairing](#lesson-3-labels-and-forid-pairing)
+- [Lesson 4: `<textarea>`, `<select>`, `<optgroup>`, and `<datalist>`](#lesson-4-textarea-select-optgroup-and-datalist)
+- [Lesson 5: Checkboxes and Radio Buttons](#lesson-5-checkboxes-and-radio-buttons)
+- [Lesson 6: Buttons - `submit`, `reset`, and `button`](#lesson-6-buttons---submit-reset-and-button)
+- [Lesson 7: Built-in Validation](#lesson-7-built-in-validation)
+- [Lesson 8: `<fieldset>` and `<legend>`](#lesson-8-fieldset-and-legend)
+- [Lesson 9: Module Project - Registration and Contact Form](#lesson-9-module-project---registration-and-contact-form)
+
 **Folder:** `06-forms/`
 **Level:** Beginner (with Advanced notes)
 **Time:** 10 to 12 hours
