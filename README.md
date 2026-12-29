@@ -2,9 +2,9 @@
 
 ![Frontend Lab](assets/banner.svg)
 
-My public record of learning frontend engineering: written HTML lessons and runnable HTML, CSS, and JavaScript practice pages.
+My public record of learning frontend engineering: written lessons and runnable practice pages for HTML, CSS, and JavaScript.
 
-[HTML lessons](curriculum/HTML/README.md) | [Practice pages](experimentation/learning-codes/README.md) | [Reading](docs/README.md)
+[Lessons](curriculum/README.md) | [Practice pages](experimentation/learning-codes/README.md) | [Reading](docs/README.md)
 
 ---
 
@@ -52,8 +52,8 @@ The goal is to understand how the browser, the language, and the tools actually 
 | Track | What is here now |
 |---|---|
 | HTML and accessibility | 12 written modules, 17 practice pages |
-| CSS | 9 draft modules, 13 practice pages |
-| JavaScript | 2 practice pages |
+| CSS | [9 draft modules](curriculum/CSS/README.md), 13 practice pages |
+| JavaScript | [2 draft modules](curriculum/JAVASCRIPT/README.md), 2 practice pages |
 | TypeScript, React, Next.js, testing, performance | Planned |
 
 ---
@@ -69,7 +69,7 @@ Planned: portfolio site, design system docs, kanban board, realtime chat, analyt
 ```
 Frontend-Lab/
 ├── assets/            # Artwork for the pages in this repo
-├── curriculum/HTML/   # Written lessons, module by module
+├── curriculum/        # Written lessons: HTML, CSS, JavaScript
 ├── docs/              # Research papers
 └── experimentation/   # Practice pages (learning-codes/)
 ```
