@@ -1,6 +1,8 @@
 # Module 09: Head, Meta, and SEO
 
-[Previous](Module%2008%20-%20Accessibility.md) | [All modules](README.md) | [Next](Module%2010%20-%20CSS-JavaScript.md)
+![Map of the lessons in this module](../../assets/module-09.svg)
+
+[Previous](Module%2008%20-%20Accessibility.md) | [All modules](README.md) | [Next](Module%2010%20-%20Connecting-CSS-%26-javascript.md)
 
 **Lessons**
 

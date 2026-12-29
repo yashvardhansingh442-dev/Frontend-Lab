@@ -1,6 +1,8 @@
 # Module 10: Connecting CSS and JavaScript
 
-[Previous](Module%2009%20-%20Head-Meta-SEO.md) | [All modules](README.md) | [Next](Module%2011%20-%20Web-Components.md)
+![Map of the lessons in this module](../../assets/module-10.svg)
+
+[Previous](Module%2009%20-%20Head-meta-%26-SEO.md) | [All modules](README.md) | [Next](Module%2011%20-%20Web-component-%26-HTML-API.md)
 
 **Lessons**
 

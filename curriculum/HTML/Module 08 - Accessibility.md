@@ -2,7 +2,7 @@
 
 ![Map of the lessons in this module](../../assets/module-08.svg)
 
-[Previous](Module%2007%20-%20Semantic-HTML.md) | [All modules](README.md)
+[Previous](Module%2007%20-%20Semantic-HTML.md) | [All modules](README.md) | [Next](Module%2009%20-%20Head-meta-%26-SEO.md)
 
 **Lessons**
 

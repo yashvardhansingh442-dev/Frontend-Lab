@@ -1,6 +1,8 @@
 # Module 12: Validate, Test, and Publish
 
-[Previous](Module%2011%20-%20Web-Components.md) | [All modules](README.md)
+![Map of the lessons in this module](../../assets/module-12.svg)
+
+[Previous](Module%2011%20-%20Web-component-%26-HTML-API.md) | [All modules](README.md)
 
 **Lessons**
 

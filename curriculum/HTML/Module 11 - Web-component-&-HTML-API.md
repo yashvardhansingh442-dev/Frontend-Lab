@@ -1,6 +1,8 @@
 # Module 11: Web Components and HTML APIs
 
-[Previous](Module%2010%20-%20CSS-JavaScript.md) | [All modules](README.md) | [Next](Module%2012%20-%20Validate-Publish.md)
+![Map of the lessons in this module](../../assets/module-11.svg)
+
+[Previous](Module%2010%20-%20Connecting-CSS-%26-javascript.md) | [All modules](README.md) | [Next](Module%2012%20-%20Validate-test-%26-publish.md)
 
 **Lessons**
 
