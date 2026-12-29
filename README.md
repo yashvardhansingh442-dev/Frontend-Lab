@@ -52,8 +52,8 @@ The goal is to understand how the browser, the language, and the tools actually 
 | Track | What is here now |
 |---|---|
 | HTML and accessibility | 12 written modules, 17 practice pages |
-| CSS | [9 draft modules](curriculum/CSS/README.md), 13 practice pages |
-| JavaScript | [2 draft modules](curriculum/JAVASCRIPT/README.md), 2 practice pages |
+| CSS | [9 modules](curriculum/CSS/README.md), 13 practice pages |
+| JavaScript | [2 modules](curriculum/JAVASCRIPT/README.md), 2 practice pages |
 | TypeScript, React, Next.js, testing, performance | Planned |
 
 ---
