@@ -5,7 +5,7 @@ flowchart LR
   A[1 The box model] --> B[2 Size] --> C[3 Spacing] --> D[4 Borders] --> E[5 Units] --> F[6 Display and overflow] --> G[7 Project]
 ```
 
-[All modules](README.md) | [Previous](Module%2002%20-%20Selectors-and-Cascade.md)
+[All modules](README.md) | [Previous](Module%2002%20-%20Selectors-and-Cascade.md) | [Next](Module%2004%20-%20Typography.md)
 
 **Lessons**
 
@@ -594,4 +594,4 @@ overflow: auto;
 ```
 
 ## Next module
-**Module 04: Typography** is planned. Until then, see the [track plan](README.md).
+Go to **Module 04: Typography**.
