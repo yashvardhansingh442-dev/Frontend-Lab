@@ -2,6 +2,6 @@
 
 ![Curriculum](../assets/curriculum.svg)
 
-- [HTML track](HTML/README.md): 8 modules
+- [HTML track](HTML/README.md): 12 modules
 
 [Back to the repo](../README.md)
