@@ -12,9 +12,9 @@
 | 06 | [Forms](Module%2006%20-%20Forms.md) | 9 |
 | 07 | [Semantic HTML](Module%2007%20-%20Semantic-HTML.md) | 6 |
 | 08 | [Accessibility](Module%2008%20-%20Accessibility.md) | 7 |
-| 09 | [Head, Meta, and SEO](Module%2009%20-%20Head-Meta-SEO.md) | 6 |
-| 10 | [CSS and JavaScript](Module%2010%20-%20CSS-JavaScript.md) | 6 |
-| 11 | [Web Components and HTML APIs](Module%2011%20-%20Web-Components.md) | 6 |
-| 12 | [Validate, Test, and Publish](Module%2012%20-%20Validate-Publish.md) | 6 |
+| 09 | [Head, Meta, and SEO](Module%2009%20-%20Head-meta-%26-SEO.md) | 6 |
+| 10 | [CSS and JavaScript](Module%2010%20-%20Connecting-CSS-%26-javascript.md) | 6 |
+| 11 | [Web Components and HTML APIs](Module%2011%20-%20Web-component-%26-HTML-API.md) | 6 |
+| 12 | [Validate, Test, and Publish](Module%2012%20-%20Validate-test-%26-publish.md) | 6 |
 
 [Back to the repo](../../README.md)
